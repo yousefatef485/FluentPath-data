@@ -1,7 +1,8 @@
 {
-  "version": "1.0.0",
-  "total_words": 91222,
-  "total_sentences": 40000,
+  "version": "2.0.0-1M",
+  "total_records": 1000000,
+  "total_words": 600000,
+  "total_sentences": 400000,
   "base_url": "https://raw.githubusercontent.com/yousefatef485/FluentPath-data/main/",
   "vocab_chunks": [
     "data/vocab/vocab_part_1.json",
@@ -13,12 +14,38 @@
     "data/vocab/vocab_part_7.json",
     "data/vocab/vocab_part_8.json",
     "data/vocab/vocab_part_9.json",
-    "data/vocab/vocab_part_10.json"
+    "data/vocab/vocab_part_10.json",
+    "data/vocab/vocab_part_11.json",
+    "data/vocab/vocab_part_12.json",
+    "data/vocab/vocab_part_13.json",
+    "data/vocab/vocab_part_14.json",
+    "data/vocab/vocab_part_15.json",
+    "data/vocab/vocab_part_16.json",
+    "data/vocab/vocab_part_17.json",
+    "data/vocab/vocab_part_18.json",
+    "data/vocab/vocab_part_19.json",
+    "data/vocab/vocab_part_20.json",
+    "data/vocab/vocab_part_21.json",
+    "data/vocab/vocab_part_22.json",
+    "data/vocab/vocab_part_23.json",
+    "data/vocab/vocab_part_24.json"
   ],
   "sentence_chunks": [
     "data/sentences/sentences_part_1.json",
     "data/sentences/sentences_part_2.json",
     "data/sentences/sentences_part_3.json",
-    "data/sentences/sentences_part_4.json"
+    "data/sentences/sentences_part_4.json",
+    "data/sentences/sentences_part_5.json",
+    "data/sentences/sentences_part_6.json",
+    "data/sentences/sentences_part_7.json",
+    "data/sentences/sentences_part_8.json",
+    "data/sentences/sentences_part_9.json",
+    "data/sentences/sentences_part_10.json",
+    "data/sentences/sentences_part_11.json",
+    "data/sentences/sentences_part_12.json",
+    "data/sentences/sentences_part_13.json",
+    "data/sentences/sentences_part_14.json",
+    "data/sentences/sentences_part_15.json",
+    "data/sentences/sentences_part_16.json"
   ]
 }
