@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0-10M",
+  "version": "3.1.0-10M-Audio",
   "compression": "gzip",
   "total_records": 10000000,
   "total_words": 1000000,
@@ -109,5 +109,19 @@
     "data/sentences/sentences_part_88.json.gz",
     "data/sentences/sentences_part_89.json.gz",
     "data/sentences/sentences_part_90.json.gz"
-  ]
+  ],
+  "audio_support": {
+    "enabled": true,
+    "total_playable_records": 10000000,
+    "offline_engine": "android_neural_tts",
+    "online_stream_template_en": "https://dict.youdao.com/dictvoice?audio={text}&type=2",
+    "online_stream_template_ar": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q={text}",
+    "supports_shadowing_speeds": [
+      0.6,
+      0.8,
+      1.0,
+      1.2
+    ],
+    "supports_local_wav_export": true
+  }
 }
