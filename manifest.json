@@ -1,5 +1,5 @@
 {
-  "version": "3.1.0-10M-Audio",
+  "version": "3.2.0-10M-DualAccent",
   "compression": "gzip",
   "total_records": 10000000,
   "total_words": 1000000,
@@ -113,9 +113,22 @@
   "audio_support": {
     "enabled": true,
     "total_playable_records": 10000000,
-    "offline_engine": "android_neural_tts",
-    "online_stream_template_en": "https://dict.youdao.com/dictvoice?audio={text}&type=2",
-    "online_stream_template_ar": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q={text}",
+    "accents": [
+      "en-US",
+      "en-GB",
+      "ar"
+    ],
+    "offline_engine": {
+      "type": "android_neural_tts",
+      "us_locale": "en-US",
+      "uk_locale": "en-GB",
+      "ar_locale": "ar"
+    },
+    "online_stream_templates": {
+      "en-US": "https://dict.youdao.com/dictvoice?audio={text}&type=2",
+      "en-GB": "https://dict.youdao.com/dictvoice?audio={text}&type=1",
+      "ar": "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q={text}"
+    },
     "supports_shadowing_speeds": [
       0.6,
       0.8,
