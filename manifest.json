@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "total_words": 91222,
+  "total_sentences": 40000,
+  "base_url": "https://raw.githubusercontent.com/yousefatef485/FluentPath-data/main/",
+  "vocab_chunks": [
+    "data/vocab/vocab_part_1.json",
+    "data/vocab/vocab_part_2.json",
+    "data/vocab/vocab_part_3.json",
+    "data/vocab/vocab_part_4.json",
+    "data/vocab/vocab_part_5.json",
+    "data/vocab/vocab_part_6.json",
+    "data/vocab/vocab_part_7.json",
+    "data/vocab/vocab_part_8.json",
+    "data/vocab/vocab_part_9.json",
+    "data/vocab/vocab_part_10.json"
+  ],
+  "sentence_chunks": [
+    "data/sentences/sentences_part_1.json",
+    "data/sentences/sentences_part_2.json",
+    "data/sentences/sentences_part_3.json",
+    "data/sentences/sentences_part_4.json"
+  ]
+}
